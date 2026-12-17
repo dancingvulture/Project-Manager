@@ -37,7 +37,7 @@ def _create_aliases_file_contents(script_files: list[str]) -> str:
     """\
     Given a language, build a string that will be the contents of the aliases file.\
     """
-    script_files_comment = f"{SCRIPT_COMMENT_PREFIX}" + ', '.join(script_files)
+    script_files_comment = f"# {SCRIPT_COMMENT_PREFIX}" + ', '.join(script_files)
     alias_text= ""      # Bash alias declarations that make usable aliases.
     alias_tables = ""   # The help-text tables describing the aliases.
     for filename in script_files:
